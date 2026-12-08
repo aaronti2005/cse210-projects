@@ -1,0 +1,4 @@
+1050
+SimpleGoal:Go to the church,Go to the church in this sunday,100,True
+EternalGoal:Read the Scripture,Read everyday the scriptures,50
+ChecklistGoal:Visit my mother,Every week visit my mother,200,400,1,1

@@ -1,0 +1,5 @@
+525
+SimpleGoal:Visit my grandpa,I need to visit my grandpa that lives far away.,100,True
+EternalGoal:Read the Book of Mormon,I need to read the Book of Mormon everyday.,25
+ChecklistGoal:Visit the temple,I need to visit the temple 4 time in this month.,50,100,4,4
+SimpleGoal:Talk with the bishop,I need to talk with my actual bishop.,100,True
